@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VANA — Sustainable Luxury · Thailand</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="shortcut icon" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <div class="preloader-logo">VANA</div>
+    <div class="preloader-tagline">Sustainable Luxury · Thailand</div>
+    <div class="preloader-line"><div class="preloader-fill"></div></div>
+    <div class="preloader-counter" id="preCounter">0%</div>
+  </div>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor" id="cursor"><div class="cursor-inner"></div></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+<div class="cursor-label" id="cursorLabel">VIEW</div>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="nav">
+  <a href="#" class="nav-logo">VANA</a>
+  <div class="nav-center" id="navCenter">
+    <a href="#properties"   class="nav-item">Properties</a>
+    <a href="#locations"    class="nav-item">Locations</a>
+    <a href="#testimonials" class="nav-item">Community</a>
+    <a href="#contact"      class="nav-item">Contact</a>
+  </div>
+  <div class="nav-right">
+    <span class="nav-year">2026</span>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- FULLSCREEN MENU -->
+<div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+  <nav class="menu-nav">
+    <a href="#"             class="menu-link" data-index="01">Home</a>
+    <a href="#properties"   class="menu-link" data-index="02">Properties</a>
+    <a href="#locations"    class="menu-link" data-index="03">Locations</a>
+    <a href="#testimonials" class="menu-link" data-index="04">Community</a>
+    <a href="#contact"      class="menu-link" data-index="05">Contact</a>
+  </nav>
+  <div class="menu-footer">
+    <span>Phuket · Koh Samui, Thailand</span>
+    <span>hello@vana-estates.com</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1800&q=85&auto=format&fit=crop" alt="" aria-hidden="true" class="hero-bg-img" loading="eager" />
+    <div class="hero-bg-overlay"></div>
+  </div>
+  <!-- BOTANICAL PLANT DECORATION -->
+  <div class="plant-hero" aria-hidden="true">
+    <svg class="plant-svg" viewBox="0 0 320 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Main stem -->
+      <path class="p-stem" d="M160,680 C158,600 155,520 158,440 C161,360 158,280 160,200 C162,130 160,75 160,15"/>
+      <!-- Large left leaf -->
+      <path class="p-leaf-1" d="M157,480 C128,450 88,415 55,378 C26,345 8,315 10,290 C12,265 35,255 62,265 C89,275 120,302 146,340 C160,362 160,430 157,480"/>
+      <!-- Large right leaf -->
+      <path class="p-leaf-2" d="M162,440 C194,408 232,374 268,344 C300,317 322,300 322,278 C322,256 300,248 276,260 C252,272 222,298 196,335 C176,365 165,408 162,440"/>
+      <!-- Left leaf vein -->
+      <path class="p-vein" d="M157,480 C95,380 35,315 10,290"/>
+      <!-- Right leaf vein -->
+      <path class="p-vein" d="M162,440 C220,365 290,304 322,278"/>
+      <!-- Medium left leaf -->
+      <path class="p-leaf-3" d="M158,315 C132,285 100,255 72,228 C48,204 35,185 38,167 C41,149 62,145 84,157 C106,169 130,198 148,232 C158,253 159,288 158,315"/>
+      <!-- Medium right leaf -->
+      <path class="p-leaf-4" d="M160,290 C188,260 218,232 248,208 C274,186 292,174 292,158 C292,142 274,138 254,150 C234,162 210,190 190,222 C174,250 163,274 160,290"/>
+      <!-- Small top left leaf -->
+      <path class="p-leaf-5" d="M158,190 C138,164 112,140 88,118 C68,100 56,86 60,70 C64,54 82,52 100,66 C118,80 138,108 152,142 C158,162 160,178 158,190"/>
+      <!-- Small top right leaf -->
+      <path class="p-leaf-6" d="M160,172 C182,148 206,124 230,104 C250,87 264,78 262,62 C260,46 244,46 228,60 C212,74 192,104 174,138 C165,156 161,166 160,172"/>
+    </svg>
+  </div>
+
+  <div class="hero-grain" aria-hidden="true"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow"><span class="line-reveal">Eco-Certified Residences · Thailand 2026</span></p>
+    <h1 class="hero-title">
+      <span class="title-line"><span class="line-mask"><em class="line-inner">Sustainable</em></span></span>
+      <span class="title-line"><span class="line-mask"><span class="line-inner">Luxury</span></span></span>
+      <span class="title-line title-line--right"><span class="line-mask"><em class="line-inner">in Thailand</em></span></span>
+    </h1>
+    <div class="hero-stats" id="heroStats">
+      <div class="hero-stat"><span class="hs-num">47</span><span class="hs-label">Eco Villas</span></div>
+      <div class="hero-stat-sep" aria-hidden="true"></div>
+      <div class="hero-stat"><span class="hs-num">12+</span><span class="hs-label">Years</span></div>
+      <div class="hero-stat-sep" aria-hidden="true"></div>
+      <div class="hero-stat"><span class="hs-num">2</span><span class="hs-label">Locations</span></div>
+    </div>
+    <div class="hero-bottom">
+      <p class="hero-desc">
+        <span class="line-reveal">Where pristine nature meets intentional living.</span>
+        <span class="line-reveal">Curated villas engineered for tomorrow.</span>
+      </p>
+      <a href="#properties" class="hero-cta" data-cursor-text="EXPLORE">
+        <span>Discover Properties</span>
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M9 3l6 6-6 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">
+    <div class="scroll-track"><div class="scroll-thumb"></div></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+  <div class="intro-inner">
+    <p class="intro-tag">About</p>
+    <p class="intro-text">
+      <span class="intro-word">We</span><span class="intro-word">design</span><span class="intro-word">residences</span><span class="intro-word">that</span><span class="intro-word">honour</span><span class="intro-word">the</span><span class="intro-word">land</span><span class="intro-word">they</span><span class="intro-word">inhabit.</span>
+      <span class="sr-only">We design residences that honour the land they inhabit.</span>
+    </p>
+    <div class="intro-columns">
+      <p>Guided by radical restraint, every Vana property undergoes a rigorous sustainability transformation — achieving measurable energy reductions while delivering an uncompromised luxury experience.</p>
+      <p>From Phuket's Andaman coast to Koh Samui's Gulf shores, we curate investments that appreciate not only in value, but in ecological integrity.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROPERTIES — CIRCULAR CAROUSEL -->
+<section class="prop-section" id="properties">
+  <div class="section-header">
+    <div class="section-header-left">
+      <span class="section-num">01</span>
+      <h2 class="section-title">Properties</h2>
+    </div>
+    <div class="section-header-right">
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter properties">
+        <button class="filter-pill active" data-filter="all"    role="tab" aria-selected="true">All</button>
+        <button class="filter-pill"        data-filter="villa"  role="tab" aria-selected="false">Villas</button>
+        <button class="filter-pill"        data-filter="condo"  role="tab" aria-selected="false">Condos</button>
+        <button class="filter-pill"        data-filter="estate" role="tab" aria-selected="false">Estates</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HORIZONTAL CARD STRIP -->
+  <div class="props-outer" id="propsOuter">
+    <div class="props-track" id="propsTrack">
+      <!-- Cards injected by JS -->
+    </div>
+  </div>
+
+  <!-- Footer nav -->
+  <div class="props-footer">
+    <button class="props-nav-btn" id="propsPrev" aria-label="Previous property">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="props-progress"><div class="props-progress-fill" id="propsProgressFill"></div></div>
+    <span class="props-count" id="propsCount">01 / 10</span>
+    <button class="props-nav-btn" id="propsNext" aria-label="Next property">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- IMMERSION BAND -->
+<section class="immersion" aria-label="Thailand landscape">
+  <div class="immersion-img-wrap">
+    <img src="https://images.unsplash.com/photo-1506665531195-3566af2b4dfa?w=1800&q=85&auto=format&fit=crop" alt="Thailand coastline" loading="lazy" class="immersion-img" />
+    <div class="immersion-overlay"></div>
+  </div>
+  <div class="immersion-content">
+    <p class="immersion-eyebrow">The Land of Smiles</p>
+    <h2 class="immersion-heading">
+      <span class="line-mask"><span class="line-inner">7,000 km</span></span>
+      <span class="line-mask"><em class="line-inner">of coastline.</em></span>
+      <span class="line-mask"><span class="line-inner">One extraordinary</span></span>
+      <span class="line-mask"><span class="line-inner">lifestyle.</span></span>
+    </h2>
+    <a href="#locations" class="immersion-btn" data-cursor-text="EXPLORE">
+      Explore Locations
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locations" id="locations">
+  <div class="section-header">
+    <div class="section-header-left">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Locations</h2>
+    </div>
+  </div>
+  <div class="locations-body">
+    <div class="loc-switcher">
+      <button class="loc-tab active" data-loc="phuket" aria-pressed="true">
+        <span class="loc-tab-num">01</span><span class="loc-tab-name">Phuket</span><span class="loc-tab-count">28 properties</span>
+      </button>
+      <button class="loc-tab" data-loc="kohsamui" aria-pressed="false">
+        <span class="loc-tab-num">02</span><span class="loc-tab-name">Koh Samui</span><span class="loc-tab-count">19 properties</span>
+      </button>
+    </div>
+    <div class="loc-map-wrap">
+      <div class="loc-map-img">
+        <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=900&q=80&auto=format&fit=crop" alt="Thailand aerial" loading="lazy" />
+        <div class="loc-map-overlay"></div>
+        <div class="map-pin" id="pinPhuket" style="left:32%;top:40%;"><div class="pin-ring"></div><div class="pin-dot"></div><div class="pin-label">Phuket</div></div>
+        <div class="map-pin" id="pinSamui"  style="left:63%;top:60%;"><div class="pin-ring"></div><div class="pin-dot"></div><div class="pin-label">Koh Samui</div></div>
+      </div>
+      <div class="loc-map-info" id="locInfo">
+        <div class="loc-info-block" data-loc="phuket">
+          <h3>Phuket</h3>
+          <p>Thailand's largest island. Andaman Sea coast. Home to 28 Vana properties across jungle hilltops and pristine beaches.</p>
+          <div class="loc-facts">
+            <div class="loc-fact"><span>28</span>Properties Available</div>
+            <div class="loc-fact"><span>14%</span>Annual Appreciation</div>
+            <div class="loc-fact"><span>2h</span>From Bangkok</div>
+          </div>
+        </div>
+        <div class="loc-info-block hidden" data-loc="kohsamui">
+          <h3>Koh Samui</h3>
+          <p>Gulf of Thailand paradise. Lush mountain interior, white sand beaches, and a growing international community of 19 Vana estates.</p>
+          <div class="loc-facts">
+            <div class="loc-fact"><span>19</span>Properties Available</div>
+            <div class="loc-fact"><span>18%</span>Annual Appreciation</div>
+            <div class="loc-fact"><span>1h</span>From Bangkok</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="section-header">
+    <div class="section-header-left">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Community</h2>
+    </div>
+  </div>
+  <div class="testi-wrap">
+    <div class="testi-track" id="testiTrack" role="list">
+      <div class="testi-slide" role="listitem">
+        <div class="testi-body">
+          <p class="testi-quote">"Buying through Vana was the finest investment decision I have made. The villa has tripled in value and rental income covers all costs comfortably."</p>
+          <div class="testi-meta"><div class="testi-avatar">S</div><div><strong>Sarah M.</strong><span>London, UK — Phuket Villa Owner</span></div></div>
+        </div>
+        <div class="testi-img"><img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=500&q=80&auto=format&fit=crop" alt="" loading="lazy" /></div>
+      </div>
+      <div class="testi-slide" role="listitem">
+        <div class="testi-body">
+          <p class="testi-quote">"The sustainability credentials are genuine — solar systems and water recycling work beautifully. Living here feels both luxurious and deeply ethical."</p>
+          <div class="testi-meta"><div class="testi-avatar">K</div><div><strong>Kenji T.</strong><span>Tokyo, JP — Koh Samui Estate Owner</span></div></div>
+        </div>
+        <div class="testi-img"><img src="https://images.unsplash.com/photo-1615571022219-eb45cf7faa9d?w=500&q=80&auto=format&fit=crop" alt="" loading="lazy" /></div>
+      </div>
+      <div class="testi-slide" role="listitem">
+        <div class="testi-body">
+          <p class="testi-quote">"Vana handled everything — from legal due diligence to interior finishing. Zero stress, extraordinary result. Our retreat is paradise made real."</p>
+          <div class="testi-meta"><div class="testi-avatar">A</div><div><strong>Amara D.</strong><span>Paris, FR — Phuket Lagoon Owner</span></div></div>
+        </div>
+        <div class="testi-img"><img src="https://images.unsplash.com/photo-1570737543098-0983d88f796d?w=500&q=80&auto=format&fit=crop" alt="" loading="lazy" /></div>
+      </div>
+    </div>
+    <div class="testi-controls">
+      <button class="testi-prev" id="testiPrev" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M11 4L6 9l5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></button>
+      <div class="testi-progress"><div class="testi-progress-fill" id="testiProgressFill"></div></div>
+      <button class="testi-next" id="testiNext" aria-label="Next"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M7 4l5 5-5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></button>
+      <span class="testi-count" id="testiCount">01 / 03</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-header">
+    <div class="section-header-left">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Contact</h2>
+    </div>
+  </div>
+  <div class="contact-body">
+    <div class="contact-left">
+      <p class="contact-statement">Begin your journey<br /><em>to Thailand.</em></p>
+      <ul class="contact-details" role="list">
+        <li><span>Email</span><a href="mailto:hello@vana-estates.com">hello@vana-estates.com</a></li>
+        <li><span>Phone</span><a href="tel:+6621234567">+66 2 123 4567</a></li>
+        <li><span>Office</span><span>Phuket &amp; Koh Samui, Thailand</span></li>
+      </ul>
+    </div>
+    <div class="contact-form-wrap">
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="field-wrap">
+            <input type="text" id="firstName" name="firstName" placeholder="First name" autocomplete="given-name" required />
+            <label for="firstName">First name</label><span class="field-line"></span>
+            <span class="field-error" id="firstNameErr" role="alert"></span>
+          </div>
+          <div class="field-wrap">
+            <input type="text" id="lastName" name="lastName" placeholder="Last name" autocomplete="family-name" required />
+            <label for="lastName">Last name</label><span class="field-line"></span>
+            <span class="field-error" id="lastNameErr" role="alert"></span>
+          </div>
+        </div>
+        <div class="field-wrap">
+          <input type="email" id="email" name="email" placeholder="Email address" autocomplete="email" required />
+          <label for="email">Email address</label><span class="field-line"></span>
+          <span class="field-error" id="emailErr" role="alert"></span>
+        </div>
+        <div class="field-wrap">
+          <select id="budget" name="budget" required>
+            <option value="" disabled selected>Investment budget</option>
+            <option value="10-25m">฿ 10M – 25M</option>
+            <option value="25-50m">฿ 25M – 50M</option>
+            <option value="50-100m">฿ 50M – 100M</option>
+            <option value="100m+">฿ 100M+</option>
+          </select>
+          <span class="field-line"></span>
+          <span class="field-error" id="budgetErr" role="alert"></span>
+        </div>
+        <div class="field-wrap">
+          <textarea id="message" name="message" rows="3" placeholder="Message (optional)"></textarea>
+          <label for="message">Message</label><span class="field-line"></span>
+        </div>
+        <button type="submit" class="form-submit" id="submitBtn" data-cursor-text="SEND">
+          <span class="submit-label">Send Enquiry</span>
+          <span class="submit-arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span>
+          <span class="submit-spinner" aria-hidden="true"></span>
+        </button>
+        <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-logo">VANA</div>
+    <p class="footer-tagline">Sustainable luxury real estate · Thailand, 2026.</p>
+  </div>
+  <div class="footer-mid">
+    <div class="footer-col"><h4>Explore</h4><ul><li><a href="#properties">Properties</a></li><li><a href="#locations">Locations</a></li><li><a href="#testimonials">Community</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div class="footer-col"><h4>Legal</h4><ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Use</a></li><li><a href="#">Cookie Policy</a></li></ul></div>
+    <div class="footer-col"><h4>Follow</h4><ul><li><a href="#">Instagram</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">Facebook</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:hello@vana-estates.com">hello@vana-estates.com</a></li><li><a href="tel:+6621234567">+66 2 123 4567</a></li><li>Phuket &amp; Koh Samui</li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Vana Luxury Estates. All rights reserved.</span><span>Crafted for a sustainable future.</span></div>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
